@@ -1,0 +1,3 @@
+Saya sedang belajar Git Branch.
+Branch aktif: fitur-pencarian
+File ini dibuat untuk memahami cara kerja branch.
